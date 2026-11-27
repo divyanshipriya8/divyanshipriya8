@@ -1,11 +1,12 @@
-## Hi there 👋
-
-<!--
-**divyanshipriya8/divyanshipriya8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Hi, I'm Divyanshi Priya 👋
 
 ### 🎓 Founder - PadhLeBhai
+👉 [PadhLeBhai - Live Website](https://divyanshipriya8.github.io/padh-le-bhai/)
+
+### 📫 Connect With Me
+- Instagram - @universebird3
+
+> *Sapna - Har student ko free me padhna + certificate mile!*
 **Confuse Mat Ho, Bas Padh Le Bhai!**
 
 School + College students ke liye FREE platform bana rahi hu!
